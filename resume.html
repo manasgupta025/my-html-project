@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Manas Gupta - Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    margin:0;
+    background:linear-gradient(120deg,#1d2671,#c33764);
+    padding:40px;
+}
+.resume{
+    width:1000px;
+    margin:auto;
+    background:#ffffff;
+    display:flex;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 25px 50px rgba(0,0,0,0.35);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* LEFT PANEL */
+.left{
+    width:32%;
+    background:linear-gradient(180deg,#4b2c83,#7a4fd8);
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+.profile-pic{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+.left h3{
+    text-align:left;
+    border-bottom:2px solid rgba(255,255,255,0.5);
+    padding-bottom:6px;
+    margin-top:30px;
+    font-size:17px;
+}
+.left p, .left li{
+    text-align:left;
+    font-size:13px;
+    color:#f1f1f1;
+}
+.left ul{
+    padding-left:18px;
+}
+.left li{
+    margin-bottom:6px;
+}
+
+/* RIGHT PANEL */
+.right{
+    width:68%;
+    padding:35px;
+    background:#fafafa;
+}
+.header-box{
+    background:linear-gradient(90deg,#4b2c83,#7a4fd8);
+    color:white;
+    padding:28px;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+.header-box h2{
+    margin:0;
+    font-size:32px;
+    letter-spacing:1px;
+}
+.header-box p{
+    margin:8px 0 0;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.section-title{
+    color:#4b2c83;
+    border-left:6px solid #7a4fd8;
+    padding-left:12px;
+    margin-top:30px;
+    font-size:20px;
+    font-weight:600;
+}
+.right p, .right li{
+    font-size:14px;
+    color:#333;
+    line-height:1.8;
+}
+.right ul{
+    padding-left:20px;
+}
+.right li{
+    margin-bottom:6px;
+}
+
+/* SKILL BADGES */
+.badges span{
+    display:inline-block;
+    background:linear-gradient(90deg,#7a4fd8,#4b2c83);
+    color:white;
+    padding:6px 14px;
+    border-radius:25px;
+    font-size:12px;
+    margin:6px 6px 0 0;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* HOVER ANIMATION */
+.resume:hover{
+    transform:scale(1.01);
+    transition:0.4s ease;
+}
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+<!-- LEFT PANEL -->
+<div class="left">
+    <img src="photo.jpg" alt="Manas Gupta" class="profile-pic">
+
+    <h3>CONTACT</h3>
+    <p>📞 Your Phone Number</p>
+    <p>📧 supreet.gupta025@gmail.com</p>
+    <p>📍 Your City, India</p>
+
+    <h3>SOFT SKILLS</h3>
+    <ul>
+        <li>Hardworking</li>
+        <li>Quick Learner</li>
+        <li>Time Management</li>
+        <li>Communication Skills</li>
+        <li>Adaptability</li>
+    </ul>
+
+    <h3>LANGUAGES</h3>
+    <ul>
+        <li>English</li>
+        <li>Hindi</li>
+    </ul>
+
+    <h3>INTERESTS</h3>
+    <ul>
+        <li>Programming</li>
+        <li>Technology Learning</li>
+        <li>Remote Work</li>
+        <li>Data Entry</li>
+    </ul>
+</div>
+
+<!-- RIGHT PANEL -->
+<div class="right">
+
+    <div class="header-box">
+        <h2>Supreet Gupta</h2>
+        <p>BCA Student | Beginner Programmer | Remote Intern</p>
+        <p>
+            Ambitious BCA first-year student with strong passion for programming and computer applications.
+            Having basic understanding of Python, HTML, C, C++ and Microsoft Excel. Actively seeking a
+            remote, part-time internship to gain hands-on experience and grow professionally.
+        </p>
+    </div>
+
+    <h2 class="section-title">EDUCATION</h2>
+    <p><b>Bachelor of Computer Applications (BCA)</b> – First Year (Ongoing)</p>
+    <ul>
+        <li>Subjects: Python, C, C++, HTML, Computer Fundamentals</li>
+        <li>Building strong logical and programming skills</li>
+    </ul>
+
+    <p><b>Class 12 (CBSE Board)</b></p>
+    <ul>
+        <li>Passed from Central Board of Secondary Education (CBSE)</li>
+        <li>Strong foundation in Mathematics and Computer Studies</li>
+    </ul>
+
+    <h2 class="section-title">TECHNICAL SKILLS</h2>
+    <div class="badges">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>C</span>
+        <span>C++</span>
+        <span>MS Excel</span>
+        <span>MS Word</span>
+        <span>Data Entry</span>
+        <span>Typing</span>
+    </div>
+
+    <h2 class="section-title">OTHER SKILLS</h2>
+    <ul>
+        <li>Typing & Copy-Paste Work</li>
+        <li>Form Filling</li>
+        <li>Chat Support</li>
+        <li>Content Posting</li>
+    </ul>
+
+    <h2 class="section-title">AVAILABILITY</h2>
+    <ul>
+        <li>2–4 hours daily</li>
+        <li>Flexible schedule</li>
+        <li>Remote / Work From Home</li>
+    </ul>
+
+    <h2 class="section-title">DECLARATION</h2>
+    <p>
+        I hereby declare that all the information provided above is true to the best of my knowledge.
+    </p>
+
+</div>
+</div>
+
+</body>
+</html>
